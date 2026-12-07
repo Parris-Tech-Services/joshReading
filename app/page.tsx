@@ -38,7 +38,7 @@ export default function Home() {
         {googleConfigured === false ? (
           <p className="mx-auto mt-6 max-w-xl text-sm text-amber-200">
             Google sign-in needs a real OAuth client ID and secret in .env.local for
-            joshualparris@gmail.com.
+            the allowed Google account.
           </p>
         ) : null}
       </div>

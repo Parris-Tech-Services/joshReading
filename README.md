@@ -13,15 +13,15 @@ A single-user ebook reader web app for PDFs and EPUBs stored in Google Drive. Fe
 
 ## Google Cloud Setup
 
-This copy is intended for the personal Google Drive account `joshualparris@gmail.com`.
-For a personal Gmail account, create a Google Cloud OAuth app with an **External** consent screen and add `joshualparris@gmail.com` as a test user while the app is unpublished.
+This copy is intended for the personal Google Drive account `your-account@gmail.com`.
+For a personal Gmail account, create a Google Cloud OAuth app with an **External** consent screen and add `your-account@gmail.com` as a test user while the app is unpublished.
 
 ### 1. Confirm the GCP project
 
 - Project ID: your personal Google Cloud project
 - Google Drive API: enabled
 - OAuth consent screen: **External**
-- Test user: `joshualparris@gmail.com`
+- Test user: `your-account@gmail.com`
 - Authorized redirect URI (dev): `http://localhost:3000/api/auth/callback/google`
 
 ### 2. Enable the Google Drive API
@@ -36,7 +36,7 @@ For a personal Gmail account, create a Google Cloud OAuth app with an **External
 2. Confirm the app type is **External**
 3. Confirm the app has the scope:
    - `https://www.googleapis.com/auth/drive`
-4. Add `joshualparris@gmail.com` as a test user
+4. Add `your-account@gmail.com` as a test user
 
 ### 4. Create or verify OAuth Credentials
 
@@ -55,7 +55,7 @@ For a personal Gmail account, create a Google Cloud OAuth app with an **External
 
 ### Troubleshooting
 
-If sign-in fails, check that `joshualparris@gmail.com` is listed as a test user on the OAuth consent screen and that the redirect URI exactly matches `NEXTAUTH_URL` plus `/api/auth/callback/google`.
+If sign-in fails, check that `your-account@gmail.com` is listed as a test user on the OAuth consent screen and that the redirect URI exactly matches `NEXTAUTH_URL` plus `/api/auth/callback/google`.
 
 ## Local Setup
 
@@ -77,7 +77,7 @@ GOOGLE_CLIENT_SECRET=<your_client_secret_from_step_4>
 NEXT_PUBLIC_GOOGLE_API_KEY=<your_google_api_key>
 NEXTAUTH_SECRET=<generate_a_random_string>
 NEXTAUTH_URL=http://localhost:3000
-ALLOWED_GOOGLE_EMAIL=joshualparris@gmail.com
+ALLOWED_GOOGLE_EMAIL=your-account@gmail.com
 ```
 
 To generate `NEXTAUTH_SECRET`, run:
@@ -102,7 +102,7 @@ Open [http://localhost:3000](http://localhost:3000) and click **Sign in with Goo
 
 ### 4. Add Drive Folder IDs
 
-Create or choose folders in the `joshualparris@gmail.com` Google Drive, then paste their folder IDs into `.env.local`:
+Create or choose folders in the `your-account@gmail.com` Google Drive, then paste their folder IDs into `.env.local`:
 
 ```
 GOOGLE_DRIVE_FOLDER_IT_PD_EBOOKS=
